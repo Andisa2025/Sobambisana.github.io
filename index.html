@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobambisana Funeral Services</title>
+  <style>
+    body {margin:0;font-family:Arial,Helvetica,sans-serif;background:#111;color:#eee;}
+    header {background:#000;color:gold;padding:40px 20px;text-align:center;}
+    nav {background:#1a1a1a;padding:12px;text-align:center;}
+    nav a {color:#eee;margin:0 15px;text-decoration:none;font-weight:bold;}
+    nav a:hover {color:gold;}
+    section {background:#1c1c1c;margin:20px;padding:25px;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,0.6);}    
+    h2 {color:gold;border-bottom:2px solid gold;padding-bottom:6px;}
+    ul {padding-left:20px;}
+    .gallery {display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px;}
+    .gallery div {background:#000;height:150px;border-radius:8px;display:flex;align-items:center;justify-content:center;color:gold;font-weight:bold;}
+    .contact-form input,.contact-form textarea {width:100%;padding:10px;margin:10px 0;border-radius:5px;border:none;}
+    .contact-form button {background:gold;color:#000;border:none;padding:12px 20px;font-weight:bold;border-radius:5px;cursor:pointer;}
+    footer {background:#000;color:gold;text-align:center;padding:15px;}
+    iframe {width:100%;height:300px;border-radius:8px;border:0;}
+    @media(max-width:600px){nav a{display:block;margin:10px 0;}}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Sobambisana Funeral Services</h1>
+  <p>We give compassionate care for your farewells</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>Sobambisana Funeral Services provides dignified, professional and compassionate funeral services. We walk with families during difficult times with respect and excellence.</p>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <ul>
+    <li>Complete Funeral Arrangements</li>
+    <li>Coffins and Caskets</li>
+    <li>Funeral Transportation</li>
+    <li>Tents, Chairs and Equipment</li>
+    <li>Family Support & Coordination</li>
+  </ul>
+</section>
+
+<section id="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <div>Coffins</div>
+    <div>Hearse</div>
+    <div>Tents</div>
+    <div>Chairs</div>
+  </div>
+  <p style="font-size:14px;">(Images can be added later)</p>
+</section>
+
+<section>
+  <h2>Our Location</h2>
+  <iframe src="https://www.google.com/maps?q=W/C%20Makhaza%20Cape%20Town&output=embed"></iframe>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p><strong>Phone:</strong> 078 406 2610</p>
+  <p><strong>Address:</strong> W/C Makhaza, Cape Town</p>
+
+  <form class="contact-form" onsubmit="sendWhatsApp();return false;">
+    <input type="text" id="name" placeholder="Your Name" required />
+    <textarea id="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send via WhatsApp</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2025 Sobambisana Funeral Services | Ready for .co.za domain</p>
+</footer>
+
+<a href="https://wa.me/27784062610" target="_blank" style="position:fixed;bottom:20px;right:20px;background:#25D366;color:white;padding:15px 20px;border-radius:50px;text-decoration:none;font-weight:bold;box-shadow:0 4px 6px rgba(0,0,0,0.4);">WhatsApp Us</a>
+
+<script>
+  function sendWhatsApp(){
+    const name=document.getElementById('name').value;
+    const msg=document.getElementById('message').value;
+    const text=`Hello, my name is ${name}. ${msg}`;
+    window.open(`https://wa.me/27784062610?text=${encodeURIComponent(text)}`,'_blank');
+  }
+</script>
+
+</body>
+</html>
